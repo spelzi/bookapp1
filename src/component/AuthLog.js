@@ -17,7 +17,11 @@ const AuthLog1 = () => {
                 </div>
                 <Form>
                   <Form.Group className="formgroup">
-                    <Form.Control placeholder="Email" className="" />
+                    <Form.Control
+                      type="Email"
+                      placeholder="Email"
+                      className=""
+                    />
                   </Form.Group>
                   <Form.Group className="formgroup">
                     <Form.Control

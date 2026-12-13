@@ -370,3 +370,113 @@ body {
   width: 300px;
   align-items: center;
 }
+
+.fotss {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+
+.fotss h1 {
+  font-size: 14px;
+}
+
+.fotss i {
+  margin-bottom: 20px;
+  font-size: 35px;
+}
+
+.footers {
+  text-align: center;
+  margin-top: 170px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.footers h1 {
+  margin-top: 50px;
+  color: #e6e6e0;
+}
+
+.footers p {
+  color: #e6e6e0;
+  margin-bottom: 50px;
+}
+
+.footers a {
+  text-decoration: none;
+  background-color: #e6e6e0;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: #000;
+}
+
+.footers ::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1590px;
+  margin-left: 64px;
+  width: 89%;
+  height: 300px;
+  background: radial-gradient(rgba(0, 0, 2, 0.218), rgba(0, 0, 2, 0.141)),
+    url(../image/modern_luxury_furniture.jpeg);
+  z-index: -1;
+}
+
+.foterss {
+  background-color: #383737;
+  color: #e6e6e0;
+}
+
+.foters {
+  display: flex;
+  margin-top: 250px;
+  margin-left: 50px;
+  margin-right: 50px;
+  justify-content: space-between;
+}
+
+.row7 h1 {
+  font-size: 35px;
+  margin-top: 60px;
+}
+
+.row7 h3 {
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 90px;
+  margin-bottom: 60px;
+}
+
+.row8 {
+  display: flex;
+}
+
+.fool {
+  margin-top: 80px;
+  margin-left: 60px;
+}
+
+.fool a {
+  text-decoration: none;
+  color: #e6e6e0;
+  background-color: #000;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.fool h3 {
+  margin-top: 50px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.fool p {
+  font-size: 15px;
+}

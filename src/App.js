@@ -25,7 +25,7 @@ function App() {
           <Route path="/login" element={<AuthLog1 />} />
           <Route path="/login/forgetPassword" element={<ForgetPass />} />
           <Route path="getstarted/register" element={<Authreg1 />} />
-          <Route path="/condition/policy" element={<ConPolicy />} />
+          <Route path="/term/condition" element={<ConPolicy />} />
         </Routes>
       </main>
     </Fragment>

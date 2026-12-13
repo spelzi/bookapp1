@@ -31,7 +31,7 @@ const MainNav = () => {
             </Link>
           </div>
         </Nav>
-        <Link className="icon" to="">
+        <Link className="icon" to="/cart">
           <i class="fa-solid fa-cart-shopping"></i>
         </Link>
       </Container>

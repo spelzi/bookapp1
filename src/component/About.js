@@ -4,6 +4,7 @@ import rate1 from "../image/rate2.jpeg";
 import rate2 from "../image/rate3.jpeg";
 import view from "../image/2222.jpeg";
 import { Form, Button } from "react-bootstrap";
+import { Link } from "react-router-dom";
 
 const About = () => {
   return (
@@ -92,11 +93,11 @@ const About = () => {
       <div className="fot">
         <div className="fots">
           <h3>ADVANTAGES OF</h3>
-          <h1>HACKATHON GROUP 2</h1>
+          <h1>HOME HARMONY</h1>
           <h3>OVER OTHER BRANDS</h3>
         </div>
         <div>
-          <div className="fotsss">
+          <div className="fotss">
             <div>
               <i class="fa-solid fa-clock"></i>
               <h1>DURABILITY</h1>
@@ -115,7 +116,48 @@ const About = () => {
             </div>
           </div>
         </div>
-        <div></div>
+      </div>
+      <div className="footers">
+        <h1>GET A DISCOUNT FROM THE COMPANY</h1>
+        <p>our company provides discounts to regular customers</p>
+        <a href="/getstarted/register">JOIN NOW</a>
+      </div>
+      <div className="foterss">
+        <div className="foters">
+          <div className="row7">
+            <h1>
+              BUY HIGH-QUALITY AND
+              <br /> EXCLUSIVE FURNITURE <br /> IN OUR STORE
+            </h1>
+            <h3>Hackathon group</h3>
+          </div>
+          <div className="row8">
+            <div className="fool">
+              <a href="/service">BUY FURNITURE</a>
+              <h3>The Company</h3>
+              <p>
+                SUCCESS STORY
+                <br />
+                INNOVATIVE
+                <br />
+                QUALITY COMES FIRST
+                <br />
+                OUR VALUES
+                <br />
+                OUR COMPANY
+              </p>
+            </div>
+            <div className="fool">
+              <a href="/about">CONTACT US</a>
+              <h3>more information</h3>
+              <p>
+                EXTENED USAGE EXAMPLES
+                <br /> EXTENED SPECIFICATION
+                <br /> EXTEND EXPLANATION
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
